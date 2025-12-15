@@ -1,0 +1,79 @@
+.header{
+    margin: 0;
+    padding-top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    margin: 0 auto;
+    border-bottom: none;
+}
+
+.timer-display{
+    text-align: center;
+}
+
+.Zawarudo{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.Zawarudo button{
+    cursor: pointer;
+}
+
+.start{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 120px;
+}
+
+.reset{
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 120px;
+}
+
+.preset{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.time-preset{
+    padding: 8px 16px;
+    background: #f1f3f4;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.primary{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+        border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 120px;
+}
+
+.primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }

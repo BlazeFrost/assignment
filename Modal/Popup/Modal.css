@@ -1,0 +1,89 @@
+.header{
+        font-size: 35px;
+    margin: 0;
+    padding-top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    margin: 0 auto;
+    border-bottom: none;
+}
+
+.button button:hover{
+    cursor: pointer;
+}
+
+.button{
+    width: 100%;
+}
+
+.primary{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 132px;
+}
+
+.success{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 132px;
+}
+
+.Error{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 43px;
+    width: 132px;
+}
+
+.modalOverlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modalOverlay.show{
+    display: flex;
+}
+
+.content{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    animation: modalIn 0.3s;
+}
+
+.content button{
+    background: none;
+    border: none;
+    font-size: 35px;
+}
+
+.content button:hover{
+    cursor: pointer;
+}

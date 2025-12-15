@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Figma</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/CSS" href="./Chronoa/time.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="header">
+        <h2>Timer - Đếm ngược thời gian</h2>
+
+    <div class="timer-display">
+        <div class="time" id="time">00:00</div>
+        <div class="Zawarudo">
+            <button class="start" id="start" onclick="startTimer()">Start</button>
+            <button class="reset" id="reset" onclick="resetTimer()">reset</button>
+        </div>
+
+        <div class="preset">
+            <button class="time-preset" onclick="setTimer(30)">30s</button>
+            <button class="time-preset" onclick="setTimer(60)">60s</button>
+            <button class="time-preset" onclick="setTimer(180)">3 min</button>
+            <button class="time-preset" onclick="setTimer(300)">5 min</button>
+        </div>
+
+        <div id="videoWrapper" style="display:none; margin-top:20px;">
+    <iframe 
+        width="560" 
+        height="315" 
+        src="https://www.youtube.com/watch?v=dQw4w9WgXcQ" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen>
+    </iframe>
+
+</div>
+    </div>
+    </div>
+    <script src="./Chronoa/time.js"></script>
+</body>
+</html>

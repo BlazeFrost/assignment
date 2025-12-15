@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Figma</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/CSS" href="./Faust/accordion.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="header">
+        <header>
+            <h2> Accordion - Câu hỏi thường gặp</h2>
+        </header>
+
+        <div class="accordion" id="accordion">
+                <button class="accordion-header" onclick="toggleAccordion(this)"><span>JavaScript là gì?</span></button>
+                <div class="accordion-body"><div class="content">JavaScript là ngôn ngữ lập trình phổ biến nhất cho web. Nó cho phép tạo ra các trang web tương tác và động.</div></div>
+        </div>
+
+        <div class="accordion" id="accordion">
+                <button class="accordion-header" onclick="toggleAccordion(this)"><span>HTML và CSS khác nhau thế nào?</span></button>
+                <div class="accordion-body"><div class="content">HTML định nghĩa cấu trúc và nội dung của trang web, trong khi CSS định nghĩa giao diện và cách hiển thị của các phần tử HTML.</div></div>
+        </div>
+
+        <div class="accordion" id="accordion">
+                <button class="accordion-header" onclick="toggleAccordion(this)"><span>Làm sao để học lập trình hiệu quả?</span></button>
+                <div class="accordion-body"><div class="content">Thực hành mỗi ngày, làm dự án thực tế, đọc code của người khác, và không ngại hỏi khi gặp khó khăn.</div></div>
+        </div>
+    </div>
+    <script src="./Faust/accordion.js"></script>
+</body>
